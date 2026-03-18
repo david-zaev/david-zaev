@@ -3,14 +3,18 @@
 I'm a Developer and Hardware Hacker bridging the gap between silicon and servers. I build native Android applications, tinker with IoT electronics, and run my own Linux servers.
 
 ### 🚀 Featured Work
-- **[SmartBus Skopje](https://github.com/david-zaev/SmartBusSkopje)**: A native Android app for real-time bus tracking, crowd reporting, and arrival predictions (Kotlin/Java, PostgreSQL).
-- **[Dreamscape](https://dreamscape.cloudns.be/)**: An interactive, custom-designed web platform.
-- **[Portfolio](https://david-zaev.github.io/portfolio)**: My personal developer space.
+- 🚌 **[SmartBus Skopje](https://github.com/david-zaev/SmartBus-Skopje)**: A native Android app for real-time bus tracking, crowd reporting, and arrival predictions (Kotlin/Java, PostgreSQL).
+- 🌊 **[Atlantis](https://github.com/david-zaev/Atlantis)**: Real-time tracker location app for the Google Find My Device Network with end-to-end decryption (Kotlin, Python).
+- 👓 **[MyopiaMirror](https://github.com/david-zaev/MyopiaMirror)**: An educational Swift app simulating nearsightedness, built for the Swift Student Challenge 2026 (SwiftUI).
+- 👆 **[HandTracking](https://github.com/david-zaev/HandTracking)**: A Python application that lets you control your computer's mouse using hand gestures (OpenCV, MediaPipe).
+- 🔍 **[GoogleFindMyTools](https://github.com/david-zaev/GoogleFindMyTools)**: Experimental tools reimplementing parts of Google's Find My Device Network (Python).
+- 🌐 **[Dreamscape](https://dreamscape.cloudns.be/)**: An interactive, custom-designed web platform.
+- 💻 **[Portfolio](https://david-zaev.github.io/portfolio)**: My personal developer space built from scratch.
 
 ### 🛠️ Tech Stack
-- **Mobile & Web:** Kotlin, Java, Android Studio, HTML/CSS/JS
+- **Mobile & Web:** Kotlin, Swift, Java, Android Studio, HTML/CSS/JS
 - **Infrastructure:** Linux, PostgreSQL, MySQL, Apache
-- **Hardware:** Raspberry Pi, ESP32, Arduino, Custom Wiring
+- **Hardware & Other:** Raspberry Pi, ESP32, Arduino, Python, OpenCV
 
 ---
 
