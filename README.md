@@ -3,7 +3,7 @@
 # Hi there, I'm David Zaev 👋
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Bridging+the+gap+between+silicon+and+servers;Hardware+Hacker+%26+Systems+Tinkerer;Native+Android+%26+Reverse+Engineering;IoT+Protocols+%26+Self-Hosted+Infrastructure" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Hardware+Hacker+%26+Vibe+Coder;Bridging+the+gap+between+silicon+and+servers;Native+Android+%26+Reverse+Engineering;IoT+Protocols+%26+Self-Hosted+Infrastructure" alt="Typing SVG" />
 </a>
 
 <p align="center">
@@ -18,8 +18,9 @@
 
 ### ⚡ About Me
 
-I'm a **Developer and Hardware Hacker** bridging the gap between silicon and servers. From tinkering with bare-metal microcontrollers and reverse engineering proprietary device networks to building production-grade native Android applications and managing Linux homelab clusters.
+I'm a **Developer, Hardware Hacker, and Vibe Coder** bridging the gap between silicon and servers. From tinkering with bare-metal microcontrollers and reverse engineering proprietary device networks to building production-grade native Android applications, desktop patchers, and managing Linux homelab clusters.
 
+* 🏄‍♂️ **Vibe Coding & Rapid Prototyping:** Bringing bold ideas, full-stack tools, and hardware experiments to life with high momentum and flow.
 * 🛰️ **Hardware & Networks:** Reversing Google's Find My Device Network protocols & building custom ESP32 IoT sensors.
 * 📱 **Native Mobile:** Crafting high-performance Android & iOS applications in Kotlin, Java, and SwiftUI.
 * 🛠️ **Systems & Tooling:** Building desktop patchers, stream sanitizers, and computer vision utilities in Python and C++.
